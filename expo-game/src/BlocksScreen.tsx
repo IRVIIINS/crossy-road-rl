@@ -225,7 +225,7 @@ function Cumulative() {
         ["PC compute (CPU-hours, all runs)", cpuHours ? cpuHours.toFixed(0) : "?"],
         ["games behind the newest player", lastPc ? lastPc.games.toLocaleString() : "?"],
         ["in-app learning", `${brain.version} rounds · ${brain.games} games · ${brain.totalUpdates} updates`],
-        ["newest player vs original (random levels)", PC_BLOCKS[0].test && lastPc?.test ? `${PC_BLOCKS[0].test.random.toFixed(1)} → ${lastPc.test.random.toFixed(1)}` : "?"],
+        ["newest player vs Baseline (random levels)", PC_BLOCKS[0].test && lastPc?.test ? `${PC_BLOCKS[0].test.random.toFixed(1)} → ${lastPc.test.random.toFixed(1)}` : "?"],
       ]} />
 
       <Text style={s.h3}>GAMES ADDED BY EACH BLOCK (CUMULATIVE)</Text>

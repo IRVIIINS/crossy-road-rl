@@ -95,8 +95,8 @@ export default function BlockAnalysis({ onWatch, onTour }: { onWatch: (m: Mode, 
         })}
       />
       <Text style={s.note}>
-        SE = standard error of the mean (sd / √games). p vs best = Welch t-test against the best player, the larger of the two level kinds. The previous
-        shipped player (before the PC training) scored {rg.previous_shipped_player?.original} / {rg.previous_shipped_player?.maker}.
+        SE = standard error of the mean (sd / √games). p vs best = Welch t-test against the best player, the larger of the two level kinds. The Baseline
+        (the shipped player before the PC training) scored {rg.previous_shipped_player?.original} / {rg.previous_shipped_player?.maker}.
         Every trained block beats it and the untrained net (always 0, it stands still until the "too slow" rule ends the round), but the
         five trained blocks are NOT significantly different from each other: standard deviations are 15–45 rows, so 30–90 games cannot separate
         them. The BEST and WORST-trained labels are the highest and lowest averages, not proven differences.

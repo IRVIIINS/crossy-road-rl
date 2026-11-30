@@ -84,7 +84,7 @@ def add_original(manifest):
     """block 0: the player that shipped before the long runs (models/expo_best.pt = src/ai/weights.json)."""
     if any(s["id"] == "original" for s in manifest["stages"]): return
     manifest["stages"].insert(0, dict(
-        id="original", label="Original", where="pc", date="2026-11 (before the long runs)",
+        id="original", label="Baseline", where="pc", date="2026-11 (before the long runs)",
         summary="First trained player (Double DQN + look-ahead, 5 seeds x 10,000 games, best seed shipped).",
         games=10_000, hours=None, gamesAllRuns=50_000, updates=None, startsFrom=None, continues=None, config="main",
         runs=5, winner=dict(job="main (best seed)", checkpoint="best.pt", iteration=None),
